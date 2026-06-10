@@ -1,25 +1,33 @@
-# Original uncompressed images (248MB - use images_optimized instead)
+# Original uncompressed images (248MB)
 DISHA PORTFOLIO IMAGES/
 
-# Python scripts (used for image processing)
+# Python processing scripts
 *.py
 
-# Temporary/working files
+# Temporary processing directories
 page_images/
 matched_pages/
+
+# PDF and text extracts
 *.pdf
-pdf_text.txt
-pdf_text_utf8.txt
+*.txt
+
+# Temp JSON files (not vercel.json)
 mapping_results.json
 quadrant_mapping.json
 refined_mapping.json
+
+# Temp HTML viewers
 viewer.html
 matched_viewer.html
 
 # OS files
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # IDE
 .vscode/
 .idea/
+*.swp
+*.swo

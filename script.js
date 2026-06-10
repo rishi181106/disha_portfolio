@@ -84,13 +84,23 @@ document.addEventListener('DOMContentLoaded', () => {
   revealElements.forEach(el => revealObserver.observe(el));
 
   // --- Smooth scroll for contents cards ---
+  const NAVBAR_HEIGHT = 80;
+
   document.querySelectorAll('.contents-card').forEach(card => {
     card.addEventListener('click', () => {
       const target = card.getAttribute('data-target');
       if (target) {
         const section = document.querySelector(target);
         if (section) {
-          section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          // Step 1: Instant jump near target (triggers lazy image loading)
+          const roughTop = section.getBoundingClientRect().top + window.pageYOffset - NAVBAR_HEIGHT;
+          window.scrollTo({ top: roughTop, behavior: 'instant' });
+
+          // Step 2: After layout settles (images claim space), smooth scroll to exact position
+          setTimeout(() => {
+            const exactTop = section.getBoundingClientRect().top + window.pageYOffset - NAVBAR_HEIGHT;
+            window.scrollTo({ top: exactTop, behavior: 'smooth' });
+          }, 150);
         }
       }
     });

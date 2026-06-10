@@ -3,7 +3,7 @@
    Design System & Styles
    ============================================================ */
 
-/* Google Fonts loaded via <link> in HTML <head> for better performance */
+/* Century Gothic — system font, no external loading needed */
 
 /* --- CSS Custom Properties --- */
 :root {
@@ -23,9 +23,9 @@
   --bg-dark: #1A1A1A;
 
   /* Typography */
-  --font-heading: 'Outfit', sans-serif;
-  --font-body: 'Inter', sans-serif;
-  --font-accent: 'Playfair Display', serif;
+  --font-heading: 'Century Gothic', 'AppleGothic', 'Futura', sans-serif;
+  --font-body: 'Century Gothic', 'AppleGothic', 'Futura', sans-serif;
+  --font-accent: 'Century Gothic', 'AppleGothic', 'Futura', sans-serif;
 
   /* Spacing */
   --section-padding: 120px;
@@ -599,8 +599,7 @@ h1, h2, h3, h4, h5, h6 {
 .project-section {
   padding: var(--section-padding) 0;
   border-top: 1px solid var(--border-gray);
-  content-visibility: auto;
-  contain-intrinsic-size: auto 2000px;
+  scroll-margin-top: 80px;
 }
 
 .project-section:nth-child(even) {
