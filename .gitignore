@@ -1,0 +1,25 @@
+# Original uncompressed images (248MB - use images_optimized instead)
+DISHA PORTFOLIO IMAGES/
+
+# Python scripts (used for image processing)
+*.py
+
+# Temporary/working files
+page_images/
+matched_pages/
+*.pdf
+pdf_text.txt
+pdf_text_utf8.txt
+mapping_results.json
+quadrant_mapping.json
+refined_mapping.json
+viewer.html
+matched_viewer.html
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

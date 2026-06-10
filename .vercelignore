@@ -1,0 +1,17 @@
+# Temporary/working files
+*.py
+*.pdf
+*.txt
+*.json
+!vercel.json
+!mapping_results.json
+
+# Directories not needed for deployment
+DISHA PORTFOLIO IMAGES/
+page_images/
+matched_pages/
+.git/
+
+# Temp files
+viewer.html
+matched_viewer.html
